@@ -21,7 +21,8 @@ local MyModule = Volt.import('Some/Directory/MyModule')
 ```
 
 ### Reserved Module Keys
-• `importable`: When attempting to import a module, if the module table has a key called `importable` set to false then Volt will error that the module cannot be imported. This is primarily used internally.
+* `importable`: When attempting to import a module, if the module table has a key called `importable` set to false then Volt will error that the module cannot be imported. This is primarily used internally.
+* `OnImport`: Called when the module is imported should be provided as a function.
 
 ### Priority Order
 When importing a module it's important to note there's an order of directories in which Volt will check if it exists.
