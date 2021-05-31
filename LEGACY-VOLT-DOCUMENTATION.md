@@ -1,3 +1,5 @@
+### NOTICE: This is the legacy documentation for Volt. If you are for some reason still using an older version of Volt use this documentation as Volt was completely reworked from version to version.
+
 # Welcome to Volt
 ***Note: Please keep in mind Volt is still in pre-alpha stages and things are bound to be broken. Documentation may also be missing. The entire planned feature set for Volt is not currently available and is also still in development.*** 
 
